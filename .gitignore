@@ -1,0 +1,11 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env.local
+
+# VSCode settings
+.vscode/
+
+# System files
+.DS_Store
